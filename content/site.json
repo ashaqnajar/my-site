@@ -1,0 +1,79 @@
+{
+  "name": "Ashaq Hussain Najar",
+  "short_name": "Dr. Najar",
+  "publication_name": "Ashaq Hussain Najar",
+  "citation_name": "A. H. Najar",
+  "email_display": "ashaq [dot] najar [at] cukashmir [dot] ac [dot] in",
+  "site_title": "Ashaq Hussain Najar | Academic Website",
+  "description": "Academic website of Dr. Ashaq Hussain Najar, Department of Tourism Studies, Central University of Kashmir.",
+  "copyright_year": 2026,
+  "footer_text": "Last updated:",
+  "attribution": {
+    "prefix": "Adapted from",
+    "source_label": "mraoaakash/academic-website-template",
+    "source_url": "https://github.com/mraoaakash/academic-website-template"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "index.html"
+    },
+    {
+      "label": "Research",
+      "path": "pages/projects.html"
+    },
+    {
+      "label": "Publications",
+      "path": "pages/publications.html"
+    },
+    {
+      "label": "News",
+      "path": "pages/news.html"
+    },
+    {
+      "label": "CV",
+      "path": "pages/cv.html"
+    }
+  ],
+  "pages": {
+    "index.html": {
+      "title": "",
+      "description": "Academic website of Dr. Ashaq Hussain Najar, tourism researcher at the Central University of Kashmir."
+    },
+    "projects.html": {
+      "title": "Research",
+      "description": "Research themes of Ashaq Hussain Najar."
+    },
+    "publications.html": {
+      "title": "Publications",
+      "description": "Publications by Ashaq Hussain Najar."
+    },
+    "news.html": {
+      "title": "News",
+      "description": "News and updates from Ashaq Hussain Najar."
+    },
+    "cv.html": {
+      "title": "CV",
+      "description": "Curriculum Vitae of Ashaq Hussain Najar."
+    }
+  },
+  "profile_image": "assets/images/profile.jpg",
+  "profile_image_alt": "Profile photo of Ashaq Hussain Najar",
+  "bio_html": "Ashaq Hussain Najar is a Senior Assistant Professor in the Department of Tourism Studies at the Central University of Kashmir, where he has taught since August 2013. He holds a PhD in Tourism Destination Marketing from the Tata Institute of Social Sciences (TISS), Mumbai, an MTM from IGNOU, and a B.Sc. in Hospitality and Hotel Administration from NCHMCT, and he qualified UGC NET in Tourism Administration &amp; Management. <br><br>His research focuses on destination marketing and branding, tourism in conflict-affected destinations, tourist risk perception, recovery marketing, social media influencers, and sustainability in hospitality. He works with qualitative methods (grounded theory, thematic analysis, phenomenology, case study and narrative research) as well as quantitative approaches, and has an interest in the philosophical foundations of research. Before moving to academia he spent three years as an Assistant Lecturer at the Institute of Hotel Management, Kurukshetra, and a year as Senior Lecturer at D Y Patil University, Mumbai.",
+  "contact": [
+    "ashaq [dot] najar [at] cukashmir [dot] ac [dot] in",
+    "Department of Tourism Studies, Central University of Kashmir, Srinagar, J&K 191201, India"
+  ],
+  "social_links": [
+    {
+      "label": "Email",
+      "url": "mailto:ashaq.najar@cukashmir.ac.in",
+      "icon": "fa-solid fa-envelope"
+    },
+    {
+      "label": "Central University of Kashmir",
+      "url": "https://www.cukashmir.ac.in/",
+      "icon": "fa-solid fa-building-columns"
+    }
+  ]
+}
