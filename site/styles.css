@@ -1146,3 +1146,30 @@ code {
     display: none;
   }
 }
+
+/* ---------- Journal pages ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.journal-subnav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.journal-subnav a { padding: 0.35rem 0.9rem; border: 1px solid var(--control-border); border-radius: 999px; background: var(--control-bg); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.journal-subnav a:hover { background: var(--menu-hover); }
+.journal-subnav a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--button-text); }
+.journal-main { padding: 1.5rem 0 3rem; display: grid; gap: 1.25rem; }
+.journal-card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 1.2rem 1.4rem; }
+.journal-card h2 { margin-top: 0; }
+.journal-card ul, .journal-card ol { padding-left: 1.3rem; }
+.journal-card li { margin-bottom: 0.35rem; }
+.journal-issue h2 { margin: 1rem 0 0.6rem; }
+.journal-article { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 0.9rem; }
+.journal-article[hidden] { display: none; }
+.journal-article-type { margin: 0; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); font-weight: 700; }
+.journal-article-title { margin: 0.2rem 0 0.3rem; font-size: 1.1rem; line-height: 1.35; }
+.journal-article-authors { margin: 0 0 0.2rem; font-weight: 600; }
+.journal-article-meta { margin: 0 0 0.5rem; font-size: 0.9rem; }
+.journal-article-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; margin: 0 0 0.4rem; }
+.journal-btn { display: inline-block; padding: 0.3rem 0.9rem; border-radius: 8px; background: var(--accent); color: var(--button-text) !important; font-weight: 700; text-decoration: none; }
+.journal-btn:hover { background: var(--accent-2); }
+.journal-doi { font-size: 0.9rem; }
+.journal-abstract summary { cursor: pointer; font-weight: 600; }
+.journal-keywords { font-size: 0.9rem; }
+.journal-tools { margin-bottom: 0.5rem; }
+.journal-tools input { width: 100%; }

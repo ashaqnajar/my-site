@@ -1,0 +1,44 @@
+# Copy this file next to the accepted manuscript, e.g. 2026-001.yaml, and fill it in.
+# Dates are YYYY-MM-DD. Lines starting with # are comments.
+
+id: 2026-001                      # unique article id (used for file names and the website)
+article_type: Original Article    # Original Article / Review Article / Case Study / Research Note ...
+title: "Full title of the article"
+authors:
+  - name: "Given Family"          # as it should print
+    affiliation: 1                # number from the affiliations list below
+    corresponding: true
+    email: "author@example.edu"
+    orcid: ""                     # e.g. 0000-0002-1825-0097 (optional)
+  - name: "Second Author"
+    affiliation: 2
+affiliations:
+  - "Department, Institution, City, Country"
+  - "Department, Institution, City, Country"
+abstract: >
+  Write the abstract here (one paragraph, usually 150-250 words).
+keywords: [keyword one, keyword two, keyword three]
+
+# Publication details
+year: 2026
+volume: 1
+issue: 1
+pages_start: 1                    # first page number of this article within the issue
+received: 2026-01-10
+revised: 2026-03-02               # leave empty if not revised
+accepted: 2026-04-15
+published: 2026-06-30             # online publication date
+
+# Back matter (printed after the main text)
+declarations:
+  conflict_of_interest: "The author(s) declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article."
+  funding: "The author(s) received no financial support for the research, authorship, and/or publication of this article."
+  acknowledgements: ""
+license: cc-by-4.0                # Zenodo licence id. cc-by-4.0 / cc-by-nc-4.0 / cc-by-nc-nd-4.0 ...
+
+# Filled in automatically by zenodo_deposit.py (do not edit)
+doi: ""
+
+# Only if the Word file starts with a title page / abstract you do NOT want repeated
+# in the PDF, say how many leading paragraphs/blocks to drop:
+strip_leading_blocks: 0

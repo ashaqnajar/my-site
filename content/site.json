@@ -27,6 +27,10 @@
       "path": "pages/publications.html"
     },
     {
+      "label": "Journal",
+      "path": "pages/journal.html"
+    },
+    {
       "label": "News",
       "path": "pages/news.html"
     },
@@ -55,6 +59,18 @@
     "cv.html": {
       "title": "CV",
       "description": "Curriculum Vitae of Ashaq Hussain Najar."
+    },
+    "journal.html": {
+      "title": "Journal",
+      "description": "Journal of Kashmir for Tourism and Catering Technology (ISSN 2348-1986)."
+    },
+    "journal-archive.html": {
+      "title": "Journal Issues",
+      "description": "Issue archive of the Journal of Kashmir for Tourism and Catering Technology."
+    },
+    "journal-submit.html": {
+      "title": "Submit a Paper",
+      "description": "Author guidelines and submission for the Journal of Kashmir for Tourism and Catering Technology."
     }
   },
   "profile_image": "assets/images/profile.jpg",

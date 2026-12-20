@@ -1,0 +1,10 @@
+# Journal-wide settings used by make_pdf.py and zenodo_deposit.py
+name: "Journal of Kashmir for Tourism and Catering Technology"
+short_name: "J. Kashmir Tour. Cater. Technol."
+issn: "2348-1986"
+frequency: "Annual"
+editor_in_chief: "Ashaq Hussain Najar"
+website: ""                       # e.g. https://YOURNAME.github.io/pages/journal.html
+accent_color: "#0b4f6c"           # masthead / headings colour
+footer_note: ""                   # optional extra line on page 1, e.g. publisher / address
+zenodo_community: ""              # optional Zenodo community identifier (e.g. "jktct")

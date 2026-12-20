@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal Issues</title>
+  <meta name="description" content="Archive of issues, Journal of Kashmir for Tourism and Catering Technology.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="../site/styles.css">
+</head>
+<body data-journal-view="archive">
+  <nav class="topbar" data-site-nav></nav>
+  <header class="hero">
+    <div class="container">
+      <p class="tag">Archive</p>
+      <h1 id="jName">Issues</h1>
+      <p class="subtitle" id="jIssn"></p>
+      <nav class="journal-subnav" aria-label="Journal sections">
+        <a href="journal.html">About</a>
+        <a href="journal-archive.html" aria-current="page">Issues</a>
+        <a href="journal-submit.html">Submit a paper</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container journal-main">
+    <div class="journal-tools"><label for="jSearch" class="sr-only">Search articles</label>
+      <input type="search" id="jSearch" class="pub-search-input" placeholder="Search title, author or keyword...">
+    </div>
+    <div id="jArchive" aria-live="polite"></div>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="../site/script.js"></script>
+  <script src="../site/journal.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal</title>
+  <meta name="description" content="Journal of Kashmir for Tourism and Catering Technology.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="../site/styles.css">
+</head>
+<body data-journal-view="home">
+  <nav class="topbar" data-site-nav></nav>
+  <header class="hero">
+    <div class="container">
+      <p class="tag">Peer-reviewed · Annual</p>
+      <h1 id="jName">Journal</h1>
+      <p class="subtitle" id="jIssn"></p>
+      <nav class="journal-subnav" aria-label="Journal sections">
+        <a href="journal.html" aria-current="page">About</a>
+        <a href="journal-archive.html">Issues</a>
+        <a href="journal-submit.html">Submit a paper</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container journal-main">
+    <section class="journal-card"><h2>About the journal</h2><p id="jAbout"></p></section>
+    <section class="journal-card"><h2>Aims and scope</h2><ul id="jScope"></ul></section>
+    <section class="journal-card"><h2>Editor-in-Chief</h2><p id="jEditor"></p></section>
+    <section class="journal-card"><h2>Latest issue</h2><div id="jLatest" aria-live="polite"></div></section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="../site/script.js"></script>
+  <script src="../site/journal.js"></script>
+</body>
+</html>

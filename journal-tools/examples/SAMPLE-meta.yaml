@@ -1,0 +1,26 @@
+id: SAMPLE-001
+article_type: Original Article
+title: "Sample Article for Testing the Journal Template: Destination Image and Tourist Risk"
+authors:
+  - {name: "Ashaq Hussain Najar", affiliation: 1, corresponding: true, email: "ashaq.najar@cukashmir.ac.in"}
+  - {name: "Sample Coauthor", affiliation: 2}
+affiliations:
+  - "Department of Tourism Studies, Central University of Kashmir, Srinagar, India"
+  - "Example Department, Example University, Example City"
+abstract: >
+  This is a SAMPLE abstract used only to check the page layout of the journal template. It is not a real article. The abstract is normally a single paragraph of 150 to 250 words that states the purpose, method, main findings and implications of the study.
+keywords: [destination image, risk perception, sample]
+year: 2026
+volume: 1
+issue: 1
+pages_start: 1
+received: 2026-01-10
+revised: 2026-03-02
+accepted: 2026-04-15
+published: 2026-06-30
+declarations:
+  conflict_of_interest: "The author(s) declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article."
+  funding: "The author(s) received no financial support for the research, authorship, and/or publication of this article."
+license: cc-by-4.0
+doi: "10.5281/zenodo.0000000"
+strip_leading_blocks: 0
